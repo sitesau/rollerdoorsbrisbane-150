@@ -1,0 +1,17 @@
+{
+  "wheel_id": 118,
+  "slug": "rollerdoorsbrisbane-150",
+  "project": "roller-door-repairs-brisbane-r-150",
+  "parent_t1_ref": "rollerdoorsbrisbane-001",
+  "node_role": "buffer",
+  "money_target": "rollerdoorsbrisbane.com.au",
+  "primary_kw": "roller door repairs brisbane",
+  "intended_url": "https://roller-door-repairs-brisbane-r-150.pages.dev/",
+  "links": [
+    {
+      "target_url": "https://roller-door-repairs-brisbane-guide.netlify.app/",
+      "anchor": "roller door repairs brisbane",
+      "rel": "follow"
+    }
+  ]
+}
